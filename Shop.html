@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skin Secret - Secure Checkout</title>
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    <section id="header">
+        <a href=""> <img src="skinsecrete.jpg.jpeg" alt="logo"></a>
+        <div>
+
+            <ul id="navbar">
+               
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Product.html">Products</a></li>
+                <li><a href="Shop.html">Shop <span id="cart-badge">0</a></li>
+                <li><a class="active" href="contact.html">contact</a></li>
+               
+
+            </ul>
+        </div>
+</section> 
+<section class="hero">
+    <!-- Paste your team's existing layout navigation bar here -->
+
+    <main class="checkout-wrapper">
+        <a href="product.html" class="back-to-products-btn">&larr; Continue Shopping</a>
+        <h1>Secure Checkout</h1>
+        
+        <!-- SECTION 1: Order Summary (With Images, Adjustable Qty, & Remove Action) -->
+        <section class="checkout-block summary-box">
+            <h2>1. Review Your Order</h2>
+            <table class="order-table">
+                <thead>
+                    <tr>
+                        <th>Product Details</th> 
+                        <th class="text-center">Quantity</th>
+                        <th class="text-right">Price</th>
+                        <th class="text-center">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+    <!-- Item 1 -->
+    <tr class="cart-row">
+        <td>
+            <div class="cart-item-flex">
+                <img src="hydrating body lotion.png" alt="Hydrating body lotion" class="cart-thumb">
+                <div>
+                    <strong>Hydrating Body Lotion</strong>
+                    <p class="item-meta">Size: 550ml</p>
+                </div>
+            </div>
+        </td>
+        <td class="text-center">
+            <!-- Added a class here to track quantity changes -->
+            <input type="number" class="cart-qty-input" value="1" min="1">
+        </td>
+        <!-- Hidden base price data stored inside data-base-price attribute -->
+        <td class="text-right line-total" data-base-price="45.00">$45.00</td>
+        <td class="text-center">
+            <button type="button" class="remove-item-btn" title="Remove item">&times;</button>
+        </td>
+    </tr>
+    <!-- Item 2 -->
+    <tr class="cart-row">
+        <td>
+            <div class="cart-item-flex">
+                <img src="body oil.png" alt="Body oil" class="cart-thumb">
+                <div>
+                    <strong>Radiant body oil</strong>
+                    <p class="item-meta">Size: 100ml</p>
+                </div>
+            </div>
+        </td>
+        <td class="text-center">
+            <input type="number" class="cart-qty-input" value="2" min="1">
+        </td>
+        <td class="text-right line-total" data-base-price="20.00">$20.00</td>
+        <td class="text-center">
+            <button type="button" class="remove-item-btn" title="Remove item">&times;</button>
+        </td>
+    </tr>
+</tbody>
+            </table>
+            
+            <div class="financial-breakdown">
+                <div class="price-row"><span>Subtotal:</span> <span id="cart-subtotal">$</span></div>
+                <div class="price-row"><span>Shipping:</span> <span id="cart-shipping">5.00</span></div>
+                <div class="price-row total-row"><span>Grand Total:</span> <span id="cart-total">$</span></div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: Final Submission Form -->
+        <form class="checkout-form">
+            
+            <!-- Delivery Details Block -->
+            <fieldset class="checkout-block">
+                <legend>2. Shipping & Delivery Details</legend>
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="john@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="address">Street Address</label>
+                    <input type="text" id="address" required placeholder="123 Main Street, Apt 4B">
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" required placeholder="New York">
+                    </div>
+                    <div class="form-group">
+                        <label for="zip">Zip / Postal Code</label>
+                        <input type="text" id="zip" required placeholder="10001">
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Payment Details Block -->
+            <fieldset class="checkout-block">
+                <legend>3. Secure Payment Information</legend>
+                <div class="form-group">
+                    <label for="card-name">Name on Card</label>
+                    <input type="text" id="card-name" required placeholder="John Doe">
+                </div>
+                <div class="form-group">
+                    <label for="card-number">Card Number</label>
+                    <input type="text" id="card-number" pattern="\d{16}" maxlength="16" required placeholder="1234567812345678">
+                </div>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="expiry">Expiration Date</label>
+                        <input type="text" id="expiry" pattern="\d{2}/\d{2}" maxlength="5" required placeholder="MM/YY">
+                    </div>
+                    <div class="form-group">
+                        <label for="cvv">CVV</label>
+                        <input type="text" id="cvv" pattern="\d{3,4}" maxlength="4" required placeholder="123">
+                    </div>
+                </div>
+            </fieldset>
+
+            <!-- Complete Order CTA -->
+            <button type="submit" class="place-order-btn">Authorize & Place Order</button>
+        </form>
+    </main>
+
+    <script src="Shop.js"></script>
+
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p class="footer-brand">&copy; 2026 Skin Secret. All Rights Reserved.</p>
+            <div class="footer-links">
+                <a href="Home.html">Home</a>
+                <a href="About.html">About us</a>
+                <a href="Product.html">Products</a>
+                <a href="Shop.html">Shop</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

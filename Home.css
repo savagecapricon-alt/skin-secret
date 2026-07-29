@@ -1,0 +1,240 @@
+/* --- LUXURIOUS HOMEPAGE COMPONENT MODULES --- */
+
+/* 1. Split-Screen Hero Setup */
+.home-hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 40px;
+    gap: 50px;
+}
+
+.hero-left-content {
+    max-width: 550px;
+}
+
+.hero-sub {
+    color: #D37286;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.hero-left-content h1 {
+    font-size: 3.2rem;
+    color: #1A1A1A;
+    line-height: 1.15;
+    margin: 0 0 20px 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.hero-left-content p {
+    color: #61594E;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0 0 35px 0;
+}
+
+.hero-cta-btn {
+    display: inline-block;
+    background-color: #D37286;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 16px 35px;
+    border-radius: 30px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: 0 5px 15px rgba(211, 114, 134, 0.25);
+    transition: all 0.2s ease;
+}
+
+.hero-cta-btn:hover {
+    background-color: #BE5F72;
+    transform: translateY(-2px);
+}
+/* --- HOME PAGE HERO BOX MINI-SCREEN FIX --- */
+.hero-right-image {
+    width: 50% !important;        /* Balanced half-screen width allocation */
+    height: 30vw !important;      /* MAGIC FIX: Height now shrinks and grows proportionally with screen width */
+    min-height: 220px !important; /* Ensures the product box stays readable when minimized */
+    max-height: 420px !important;
+    background-color: #ffffff !important;
+    border-radius: 24px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border: 1px solid #EAE1D4 !important;
+    overflow: hidden !important;
+}
+
+.floating-hero-product {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important; /* Forces the photo background to stay locked flush to all 4 walls */
+    display: block !important;
+    animation: floatingAnimation 4s ease-in-out infinite !important; 
+}
+
+/* 2. Brand Value Props Strip */
+.value-props-bar {
+    background-color: #ffffff;
+    border-top: 1px solid #EAE1D4;
+    border-bottom: 1px solid #EAE1D4;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 20px;
+    margin: 60px 0;
+    text-align: center;
+}
+
+.prop-item h3 {
+    margin: 10px 0 5px 0;
+    color: #1A1A1A;
+    font-size: 1.1rem;
+}
+
+.prop-item p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #8C8275;
+}
+
+.prop-icon {
+    font-size: 1.8rem;
+    color: #D37286;
+}
+
+/* 3. Featured Showcase Grid */
+.featured-showcase-section {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.home-section-title {
+    color: #D37286;
+    font-size: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 0 0 10px 0;
+}
+
+.home-section-subtitle {
+    color: #8C8275;
+    margin: 0 0 45px 0;
+    font-style: italic;
+}
+
+.compact-featured-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.featured-mini-card {
+    background: #ffffff;
+    border: 1px solid #EAE1D4;
+    border-radius: 16px;
+    padding: 25px;
+    transition: transform 0.3s ease;
+}
+
+.featured-mini-card:hover {
+    transform: translateY(-5px);
+}
+
+.featured-mini-card img {
+    height: 160px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    width: 100%;
+}
+
+.featured-mini-card h4 {
+    margin: 0 0 12px 0;
+    color: #1A1A1A;
+    font-size: 1.1rem;
+}
+
+.featured-mini-card a {
+    color: #D37286;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* 4. Spacious Ambient Story Box Callout */
+.home-story-callout {
+    max-width: 950px;
+    margin: 100px auto 60px auto;
+    padding: 0 20px;
+}
+
+.callout-box-container {
+    background-color: #ffffff;
+    border: 1px solid #D37286;       /* Framed line style matching product view columns */
+    border-radius: 20px;
+    padding: 50px 40px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(211, 114, 134, 0.03);
+}
+
+.callout-box-container h2 {
+    color: #D37286;
+    font-size: 1.8rem;
+    margin: 0 0 20px 0;
+    text-transform: uppercase;
+}
+
+.callout-box-container p {
+    color: #61594E;
+    line-height: 1.6;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+}
+
+.outline-cta-btn {
+    display: inline-block;
+    border: 1px solid #D37286;
+    color: #D37286;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.outline-cta-btn:hover {
+    background-color: #D37286;
+    color: #ffffff;
+}
+
+/* --- MOBILE COMPONENT COLLAPSE RESPONSIVENESS --- */
+@media screen and (max-width: 768px) {
+    .home-hero-section {
+        flex-direction: column-reverse; /* Stacks image above text layout on small mobile screens */
+        text-align: center;
+        padding: 0 20px;
+    }
+    .hero-right-image {
+        width: 100%;
+        height: 300px;
+    }
+    .hero-left-content h1 {
+        font-size: 2.2rem;
+    }
+    .value-props-bar {
+        flex-direction: column;
+        gap: 30px;
+    }
+}

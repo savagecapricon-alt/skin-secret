@@ -1,0 +1,147 @@
+/* --- PREMIUM ISOLATED CARD MODULES --- */
+.skin-secret-body {
+    background-color: #FAF6EE;
+    margin: 0;
+    padding: 0;
+}
+
+.premium-catalog-wrapper {
+    max-width: 480px; /* Forces beautiful, high-end smartphone proportions */
+    margin: 30px auto;
+    padding: 0 15px;
+    font-family: 'Segoe UI', Arial, sans-serif';
+}
+
+/* Individual isolated product layout boxes */
+.premium-product-card {
+    background: #ffffff;
+    border-radius: 24px; /* Smooth rounded corners matching reference image */
+    overflow: hidden;
+    margin-bottom: 35px; /* Creates clean space between separate items */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+}
+
+/* Image bounding wrapper box container */
+.premium-image-wrapper {
+    position: relative;
+    width: 60%;
+    height: 250px;
+    margin: 20px auto 0 auto;
+     /* Significantly expanded photo layout display area */
+    background-color: #FAF6EE;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.premium-hero-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Crops cleanly to box edges without squishing bottle */
+}
+
+/* Circular minimalist floating wishlist icon */
+.premium-heart-btn {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: none;
+    font-size: 1.1rem;
+    color: #4A4A4A;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+}
+
+.premium-heart-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Description Text Blocks Container layout space */
+.premium-content-block {
+    padding: 24px;
+    background: #FAF6EE;
+    border: 1px solid #D37286;
+    border-radius: 6px;
+    margin: 20px;
+    box-sizing: border-box;
+}
+
+.premium-product-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #1A1A1A;
+    margin: 0 0 12px 0;
+}
+
+.premium-meta-box {
+    margin-bottom: 25px;
+}
+
+.premium-description {
+    font-size: 0.95rem;
+    color: #555555;
+    line-height: 1.5;
+    margin: 0 0 10px 0;
+}
+
+.premium-spec {
+    font-size: 0.85rem;
+    color: #7A7A7A;
+    margin: 0 0 8px 0;
+}
+
+.premium-stock-indicator {
+    font-size: 0.85rem;
+    color: #7A7A7A;
+    margin: 0;
+}
+
+.stock-alert {
+    color: #D37286; /* Skin secret accents for low inventory alerts */
+    font-weight: 600;
+}
+
+/* Bottom Actions Split Container Block */
+.premium-purchase-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.premium-price-tag {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1A1A1A;
+}
+
+/* Rounded block custom Add To Cart action trigger button */
+.premium-cart-action-btn {
+    background-color: #D37286; /* Skin secret custom pink branding palette */
+    color: #ffffff;
+    border: none;
+    border-radius: 30px; /* Oval pills styling shape matching reference card */
+    padding: 15px 38px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(211, 114, 134, 0.2);
+    transition: all 0.2s ease;
+}
+
+.premium-cart-action-btn:hover {
+    background-color: #BE5F72;
+}
+
+/* Active removal state styles to toggle items out of user carts */
+.premium-cart-action-btn.remove-state {
+    background-color: #FAF6EE;
+    color: #C53030;
+    border: 1px solid #C53030;
+}

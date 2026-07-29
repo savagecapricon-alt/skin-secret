@@ -1,0 +1,272 @@
+img {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+body {
+    width: 100%;
+    font-family: 'Segoe UI', Arial, sans-serif'
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    background: #d37286;
+    
+
+}
+#navbar {
+    display: flex;
+    align-items:center ;
+       justify-content: center;
+}
+#navbar li{
+    list-style: none;
+    padding: 0 20px;
+
+}
+#navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(9, 9, 9);
+    transition: o.3s ease;
+} 
+#navbar li a:hover,
+#navbar li a.active{
+    color: rgb(255, 255, 255);
+
+}
+#navbar li a.active::after, 
+#navbar li a:hover::after {
+    content: "";
+    width: 30%;
+    height: 2px;
+    position: absolute;
+    bottom: -4px;
+    left: 20px;
+
+}
+.hero-text img{
+    margin-left: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;}
+
+     .hero{
+        display: flex;
+        margin: 10px 10px 10px 10px;
+        align-items: center;
+        flex-direction: row;
+        background-image: url('productsonlybanner.jpeg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+width: 100%;
+    height: 42vw;
+    min-height: 250px;
+max-height: 550px;
+ }
+    .hero-text {
+        margin: 25px;
+        max-width: 500px;
+       
+       
+    }
+
+    .hero-texth1{
+        font-size: 50px;
+        color: #D37286;
+         display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .hero-text p{
+        font-size: 18px;
+        line-height: 30px; 
+        
+    }
+    .hero-image img{
+        width: 100%;
+        height: 250px;
+        margin: 20px 20px 20px 20px;
+        padding: 10px;
+
+        
+    }
+    .hero-img{
+        width: 100%;
+        border-radius: 15px;
+        
+    }
+    .contact{
+        display: flex;
+        justify-content: space-between;
+        gap: 40px;
+        padding: 60px;
+
+
+    }
+    .contact-form{
+        width: 60%;
+    }
+    .contact-info {
+        width: 100%;
+        padding: 20px;
+        background: #D37286 ;
+        color: #ffffff;
+        padding: 20px;
+        border-radius: 6px;
+        margin-bottom: 20px;
+        font-size: 12px;
+        box-sizing: border-box;
+    }
+    .contact-form h2,
+    .contact-form h2{
+        margin-bottom: 20px;
+        color:#D37286;
+    }
+    .contact-form input,
+    .contact-form select,
+    .contact-form textarea{
+        display: block;
+        width: 100%;
+        padding: 15px;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        border: 1px solid #D37286;
+        border-radius: 12px;
+        cursor: pointer;
+        font-size: 12px;
+
+    }
+    .contact-form button{
+        resize: none;
+        background: #D37286;
+        padding: 10px;
+    }
+    .contact-form button:hover{
+        background:#D37286 ;
+    }
+    .newsletter input{
+        text-align: center;
+        background:#D37286 ;
+        padding: 10px;
+
+    }
+    .newsletter input{
+        width: 300px;
+        padding: 10px;
+
+    }
+.newsletter button{
+    padding: 10px 20px;
+    background:#D37286 ;
+    border: none;
+}
+footer{
+    background: #D37286;
+}
+/* --- ACCESSIBILITY ROUNDING TARGET FOR THE SEND MESSAGE BUTTON --- */
+.contact-form button,
+.contact-form input[type="submit"],
+button[type="submit"] {
+    border-radius: 30px !important;       /* Transforms the square button into a clean pill shape */
+    padding: 12px 35px !important;        /* Gives it a slightly wider, premium luxury tap area */
+    background-color: #D37286 !important; /* Forces your brand's signature pink shade */
+    color: #ffffff !important;            /* Pure white high-contrast text */
+    border: none !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important; /* Makes it crisp and readable like the other pages */
+    letter-spacing: 0.5px !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease !important;
+}
+
+/* Add a sleek interactive hover transition effect */
+.contact-form button:hover,
+button[type="submit"]:hover {
+    background-color: #BE5F72 !important; /* Soft dark rose on mouse focus */
+}/* Paste this if you just want to target all input fields and buttons globally at the bottom */
+input[type="email"] {
+    border-radius: 30px !important;
+    padding: 12px 20px !important;
+    margin-right: 10px !important;
+    border: 1px solid #D37286 !important;
+    background-color: #FCFBF9 !important;
+}
+
+/* Targets the button directly next to your email field */
+input[type="email"] + button, 
+input[type="email"] + input[type="submit"] {
+    border-radius: 30px !important;
+    padding: 12px 30px !important;
+    background-color: #D37286 !important;
+    color: #ffffff !important;
+    border: none !important;
+    cursor: pointer !important;
+    font-weight: 600 !important;
+}
+/* --- UNIFIED BRANDED FOOTER STYLING --- */
+.main-footer {
+    background-color: #D37286;       /* Skin Secret signature rose pink */
+    padding: 30px 20px;
+    margin-top: 80px;                /* Creates generous breathing room below page content */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;  /* Pushes copyright to the left, links to the right */
+    align-items: center;
+    flex-wrap: wrap;                 /* Gracefully wraps elements on small mobile viewports */
+    gap: 20px;
+}
+
+.footer-brand {
+    color: #ffffff;                  /* High contrast white text */
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    margin: 0;
+    font-weight: 500;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;                       /* Spacious layout gap between footer text options */
+}
+
+.footer-links a {
+    color: #FAF6EE;                  /* Soft cream color text for primary footer nav options */
+    text-decoration: none;           /* Removes default lines underneath */
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+/* Adds a gentle visual change when users hover their cursor over footer options */
+.footer-links a:hover {
+    opacity: 0.8;
+    text-decoration: underline;      /* Re-introduces classic clean line decoration on hover */
+}
+
+/* --- MOBILE FOOTER LAYER RESPONSIVENESS --- */
+@media screen and (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;      /* Stacks blocks straight on top of each other on smartphones */
+        text-align: center;
+    }
+    .footer-links {
+        justify-content: center;
+        gap: 15px;
+    }
+}

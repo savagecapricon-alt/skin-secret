@@ -1,0 +1,516 @@
+/*nav bar*/
+#header{
+    background-color: #D37286;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    height: 70px;
+    box-sizing: border-box;
+}
+#header img[alt="logo"]{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+#navbar {
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    gap: 30px;
+}
+#navbar li a{
+color: rgb(9, 9, 9);
+text-decoration: none;
+font-family: 'Segoe UI', Arial, sans-serif';
+font-size: 14px;
+font-weight: 500;
+transition: opacity 0.2s;
+}
+.nav-links a:hover{
+    opacity: 0.8;
+}
+.nav-links a.active{
+    font-weight: bold;
+}
+/* Core Page Theme colors based on Skin Secret Image */
+body {
+    background-color: #FAF6EE; /* Warm cream/beige background */
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif';
+}
+
+.checkout-wrapper {
+    max-width: 750px;
+    margin: 50px auto;
+    padding: 0 20px;
+    color: #4A4A4A;
+}
+
+.checkout-wrapper h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+    color: #D37286; /* Elegant rose logo text matching */
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.checkout-block {
+    background: #ffffff;
+    border: 1px solid #EAE1D4;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(211, 114, 134, 0.05);
+}
+
+fieldset.checkout-block {
+    border: 1px solid #EAE1D4;
+}
+
+legend {
+    font-size: 1.15rem;
+    font-weight: 600;
+    padding: 0 10px;
+    color: #D37286;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Order Summary Table Elements */
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+
+/* Heading row background utilizing brand color */
+.order-table th {
+    background-color: #D37286; /* Rose Pink Heading Background */
+    color: #ffffff; /* White text for contrast */
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    padding: 14px 12px;
+}
+
+.order-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #F3EDE2;
+    font-size: 0.95rem;
+    vertical-align: middle;
+}
+
+/* Layout for Image next to details inside table cell */
+.cart-item-flex {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cart-thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #EAE1D4;
+}
+
+.item-meta {
+    margin: 4px 0 0 0;
+    font-size: 0.8rem;
+    color: #8C8275;
+}
+
+/* Quantity input field inside the row */
+.cart-qty-input {
+    width: 50px;
+    padding: 6px;
+    text-align: center;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    font-size: 0.95rem;
+}
+
+/* Completely remove element button action styling */
+.remove-item-btn {
+    background: none;
+    border: none;
+    color: #A09584;
+    font-size: 1.5rem;
+    cursor: pointer;
+    line-height: 1;
+    padding: 5px 10px;
+    transition: color 0.2s;
+}
+
+.remove-item-btn:hover {
+    color: #E53E3E; /* Bright red highlight to confirm removal action */
+}
+
+/* Financial Grid Utilities */
+.financial-breakdown {
+    border-top: 1px dashed #EAE1D4;
+    padding-top: 15px;
+    max-width: 300px;
+    margin-left: auto;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    color: #61594E;
+}
+
+.total-row {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #D37286;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #F3EDE2;
+}
+
+/* Form Controls Layout */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #61594E;
+}
+
+.form-group input {
+    padding: 12px;
+    border: 1px solid #CBD5E0;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    background-color: #FCFBF9;
+}
+
+.form-group input:focus {
+    border-color: #D37286;
+    box-shadow: 0 0 0 3px rgba(211, 114, 134, 0.15);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Authorize & Place Order Call To Action Button */
+.place-order-btn {
+    display: block;
+    width: 100%;
+    background-color: #D37286; /* Rose Pink Button Background */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 18px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    box-shadow: 0 4px 12px rgba(211, 114, 134, 0.2);
+    transition: background 0.2s, transform 0.1s;
+}
+
+.place-order-btn:hover {
+    background-color: #BE5F72; /* Slightly darker rose on mouse hover */
+}
+
+.place-order-btn:active {
+    transform: scale(0.99);
+}
+
+/* Interactive Utility Helpers */
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+/* --- OVERRIDE RULES FOR SKIN SECRET PRODUCT CARD --- */
+
+/* 1. Force the image container to shrink to roughly 30% width (70% smaller) and center it */
+.premium-image-wrapper {
+    width: 80% !important;        /* Makes the image container drastically smaller */
+    height: 400px !important;     /* Restricts the vertical height */
+    margin: 20px auto 0 auto !important; /* Centering magic: auto left and right margins */
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    background: transparent !important;
+}
+
+/* Ensure the product photo stays neatly tucked inside the smaller box boundaries */
+.premium-hero-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important; /* Prevents awkward cropping of the soap boxes */
+}
+
+/* 2. Turn the content block into a clean, framed input-style description box */
+.premium-content-block {
+    background-color: #FCFBF9 !important; /* Soft cream input background */
+    border: 1px solid #D37286 !important; /* Rose pink border outline matching contact inputs */
+    border-radius: 6px !important;        /* Clean, sharp corner radius */
+    padding: 20px !important;             /* Inner text padding */
+    margin: 25px !important;              /* Outer spacing boundaries to float nicely inside the card */
+    box-sizing: border-box !important;
+}
+
+/* 3. Make the Add to Cart button significantly larger and perfectly colored */
+.premium-cart-action-btn {
+    background-color: #D37286 !important; /* Matches your navbar color exactly */
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 30px !important; 
+    padding: 14px 35px !important;        /* Noticeably wider and taller button area */
+    font-size: 1.05rem !important;        /* Larger typography presence */
+    font-weight: 600 !important;
+    cursor: pointer !important;
+}
+/* --- THE MISSING WRAPPER CONNECTOR CLASS --- */
+.premium-product-card {
+    background: #ffffff !important;
+    border: 1px solid #EAE1D4 !important;
+    border-radius: 16px !important;
+    margin-bottom: 45px !important;     /* Spacious gap below each separate card */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02) !important;
+    
+    /* THE FIX: Activates the side-by-side flex layout engine */
+    display: flex !important;           
+    align-items: stretch !important;    /* Forces LEFT image and RIGHT text to be the exact same height */
+    overflow: hidden !important;
+    width: 100% !important;
+    max-width: 850px !important;        /* Premium balanced landscape width */
+    margin-left: auto !important;
+    margin-right: auto !important;
+}
+
+/* --- ADJUST THE EXISTING LEFT SIDE: IMAGE WRAPPER --- */
+.premium-image-wrapper {
+    position: relative !important;
+    width: 45% !important;              /* Image column takes up 45% of the card width */
+    height: 380px !important;           /* Clean, fixed uniform height for your product images */
+    margin: 0 !important;               /* Strips out the old auto-centering margins */
+    border-radius: 0 !important;        /* Squares the edge to sit flush against the center boundary */
+    background-color: #FCFBF9 !important;
+    flex-shrink: 0 !important;
+}
+
+.premium-hero-img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;       /* Crops your product image beautifully to fill its box half */
+}
+
+/* --- ADJUST THE EXISTING RIGHT SIDE: DESCRIPTION WRAPPER --- */
+.premium-content-block {
+    width: 55% !important;              /* Text column takes up the remaining 55% of the card */
+    padding: 30px !important;           /* Generous spacing inside the text frame border */
+    margin: 0 !important;               /* Strips out the old float spacing */
+    background-color: #ffffff !important;
+    border: none !important;            /* Strips your old contact-style input border outline */
+    border-radius: 0 !important;
+    
+    /* Uses vertical flexbox to space your title and baseline elements neatly */
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important; /* Title at the top, purchase tools pinned to the bottom */
+    box-sizing: border-box !important;
+}
+
+/* Cleanup layout spacing for elements inside the content stack */
+.premium-product-title {
+    margin: 0 0 10px 0 !important;
+    font-size: 1.4rem !important;
+    color: #1A1A1A !important;
+}
+
+.premium-meta-box {
+    margin-bottom: 20px !important;
+}
+
+/* --- BASELINE ALIGNMENT FOR PRICE & BIGGER BUTTON --- */
+.premium-purchase-footer {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin-top: auto !important;        /* Securely pins this row to the absolute floor of the card */
+    padding-top: 15px !important;
+    border-top: 1px dashed #F3EDE2 !important; /* Elegant divider separator line */
+}
+
+/* Ensure your big brand-shade pink button aligns perfectly */
+.premium-cart-action-btn {
+    background-color: #D37286 !important; /* Solid match to your header navigation pink */
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 30px !important;
+    padding: 14px 35px !important;        /* Physically larger clickable tap region */
+    font-size: 1.02rem !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+}
+/* --- LIVE NAVIGATION CART BADGE --- */
+#cart-badge {
+    background-color: #ffffff; /* White circle background */
+    color: #D37286;            /* Skin Secret rose pink number text */
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 50%;        /* Perfect circle shape */
+    margin-left: 5px;          /* Clean gap from the word 'Shop' */
+    display: inline-block;
+    vertical-align: middle;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* Hide the badge circle automatically if there are no items in the basket */
+#cart-badge.hidden-badge {
+    display: none;
+}
+
+/* --- BACK TO PRODUCTS NAVIGATION BUTTON --- */
+.back-to-products-btn {
+    display: inline-block;
+    color: #D37286;            /* Matches your primary brand color */
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding: 8px 16px;
+    border: 1px solid #D37286; /* Clean rose pink outline border edge */
+    border-radius: 30px;       /* Smooth rounded button caps */
+    transition: all 0.2s ease;
+}
+
+.back-to-products-btn:hover {
+    background-color: #D37286; /* Flips color profile gracefully on mouse hover */
+    color: #ffffff;
+    transform: translateX(-3px); /* Subtle nudging animation effect to the left */
+}
+/* --- UNIFIED BRANDED FOOTER STYLING --- */
+.main-footer {
+    background-color: #D37286;       /* Skin Secret signature rose pink */
+    padding: 30px 20px;
+    margin-top: 80px;                /* Creates generous breathing room below page content */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;  /* Pushes copyright to the left, links to the right */
+    align-items: center;
+    flex-wrap: wrap;                 /* Gracefully wraps elements on small mobile viewports */
+    gap: 20px;
+}
+
+.footer-brand {
+    color: #ffffff;                  /* High contrast white text */
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    margin: 0;
+    font-weight: 500;
+}
+
+.footer-links {
+    display: flex;
+    gap: 25px;                       /* Spacious layout gap between footer text options */
+}
+
+.footer-links a {
+    color: #FAF6EE;                  /* Soft cream color text for primary footer nav options */
+    text-decoration: none;           /* Removes default lines underneath */
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+/* Adds a gentle visual change when users hover their cursor over footer options */
+.footer-links a:hover {
+    opacity: 0.8;
+    text-decoration: underline;      /* Re-introduces classic clean line decoration on hover */
+}
+
+/* --- MOBILE FOOTER LAYER RESPONSIVENESS --- */
+@media screen and (max-width: 600px) {
+    .footer-content {
+        flex-direction: column;      /* Stacks blocks straight on top of each other on smartphones */
+        text-align: center;
+    }
+    .footer-links {
+        justify-content: center;
+        gap: 15px;
+    }
+}
+/* --- THE ULTIMATE FIELDSET & LEGEND LAYOUT FIX --- */
+
+/* 1. Force the native fieldset box container to behave like a standard div card */
+fieldset.checkout-block,
+.checkout-block {
+    display: block !important;
+    position: relative !important;
+    height: auto !important;
+    padding: 35px 25px 25px 25px !important; /* Generous top padding room to house the headings */
+    border: 1px solid #D37286 !important;     /* Your signature brand pink outline border */
+    border-radius: 16px !important;            /* Smooth, rounded box caps matching your aesthetic */
+    background-color: #ffffff !important;
+    box-sizing: border-box !important;
+    margin-bottom: 40px !important;            /* Spacious gap below the card */
+}
+
+/* 2. Force the floating legend titles back down into the white cards */
+fieldset.checkout-block legend,
+.checkout-block h3,
+legend {
+    display: block !important;
+    position: static !important;        /* Completely destroys the absolute floating physics layer */
+    float: left !important;             /* Pulls it away from the border wire frame */
+    width: 100% !important;             /* Spans the full box interior width line */
+    color: #D37286 !important;          /* Skin Secret pink theme heading color */
+    font-size: 1.15rem !important;
+    font-weight: bold !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    margin: 0 0 25px 0 !important;      /* Creates a large, clean gap below the section heading */
+    padding: 0 !important;
+    border-bottom: 1px dashed #F3EDE2 !important; /* Elegant divider underneath the section title */
+    padding-bottom: 10px !important;
+}
+
+/* 3. Re-align the dual grid stacks (City/Zip Code and Expiry/CVV) */
+.form-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important; /* Clean horizontal split alignment rows */
+    gap: 20px !important;
+    width: 100% !important;
+    clear: both !important;             /* Prevents floating overlapping errors */
+    margin-top: 15px !important;
+}
+
+.form-group {
+    display: flex !important;
+    flex-direction: column !important;
+    margin-bottom: 18px !important;
+    height: auto !important;
+    clear: both !important;
+}

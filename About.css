@@ -1,0 +1,182 @@
+/* --- ABOUT US STYLING SHEETS --- */
+/* --- RESPONSIVE PROPORTIONAL BANNER FIX --- */
+.about-hero-banner {
+    width: 100% !important;
+    height: 42vw !important; /* MAGIC FIX: Scales the height dynamically based on screen width */
+    min-height: 250px !important; /* Prevents the banner from getting microscopically small on tiny phones */
+    max-height: 550px !important; /* Prevents the banner from getting ridiculously tall on giant monitors */
+    background: linear-gradient(rgba(211, 114, 134, 0.3), rgba(211, 114, 134, 0.5)), 
+                url('banner.png') center/cover no-repeat !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+}
+.banner-overlay h1 {
+    color: #ffffff;
+    font-size: 3rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin: 0 0 10px 0;
+    text-shadow:
+     -1px -1px 0 rgba(211,114,134,0.5);
+}
+
+.banner-overlay p {
+    color: #FAF6EE;
+    font-size: 1.2rem;
+    margin: 0;
+    font-style: italic;
+}
+
+/* Base Wrapper */
+.about-page-wrapper {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+    font-family: 'Segoe UI', Arial, sans-serif'
+}
+
+.section-title {
+    text-align: center;
+    color: #D37286;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    font-size: 1.8rem;
+}
+
+/* 2. Timeline Dynamic Mechanism */
+.timeline-container {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto 80px auto;
+    padding: 20px 0;
+}
+
+/* The vertical rose pink timeline axis string line */
+.timeline-container::after {
+    content: '';
+    position: absolute;
+    width: 2px;
+    background-color: #D37286;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -1px;
+}
+
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    background-color: transparent;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+/* Alternating positioning logic */
+.left-item { left: 0; text-align: right; }
+.right-item { left: 50%; text-align: left; }
+
+/* Timeline Intersection Nodes */
+.timeline-dot {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    right: -7px;
+    background-color: #ffffff;
+    border: 3px solid #D37286;
+    top: 25px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.right-item .timeline-dot { left: -7px; }
+
+/* The description block bubbles inside the timeline */
+.timeline-card {
+    padding: 20px 25px;
+    background-color: #ffffff;
+    border: 1px solid #EAE1D4;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(211, 114, 134, 0.02);
+}
+
+.timeline-date {
+    font-weight: bold;
+    color: #D37286;
+    font-size: 1.2rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.timeline-card h3 {
+    margin: 0 0 8px 0;
+    color: #4A4A4A;
+}
+
+.timeline-card p {
+    font-size: 0.95rem;
+    color: #61594E;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* 3. Floating Bottom Content Cards Layout */
+.floating-cards-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+/* Spacious, floating input-style box blocks with nice dimensions */
+.floating-info-card {
+    background: #ffffff;
+    border: 1px solid #D37286;       /* Framed line style like your checkout/contact inputs */
+    border-radius: 20px;              /* High-end floating rounded aesthetic choice */
+    padding: 35px 30px;               /* Heavily padded internal breathing space */
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(211, 114, 134, 0.04); /* Subtle ambient shadow elevation */
+    transition: transform 0.3s ease;
+}
+
+.floating-info-card:hover {
+    transform: translateY(-8px);      /* Gives a gorgeous physical floating lift action on cursor focus */
+}
+
+.card-icon-header {
+    font-size: 2rem;
+    margin-bottom: 15px;
+    color: #D37286;
+}
+
+.floating-info-card h2 {
+    color: #D37286;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 15px 0;
+}
+
+.floating-info-card p {
+    font-size: 0.95rem;
+    color: #61594E;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- MOBILE TIMELINE AXIS COLLAPSE TRANSFORMATION --- */
+@media screen and (max-width: 768px) {
+    .timeline-container::after { left: 31px; } /* Pull axis bar to the far left wall */
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+        text-align: left !important;
+    }
+    
+    .right-item { left: 0; }
+    .timeline-dot { left: 24px !important; right: auto; }
+}
