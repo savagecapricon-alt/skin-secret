@@ -93,3 +93,45 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     } });
 
+// === MTN MOMO DUAL FIELD TOGGLE ENGINE ===
+document.addEventListener("DOMContentLoaded", () => {
+    const paymentSelect = document.getElementById("payment-method");
+    const cardGroup = document.getElementById("card-fields-group");
+    const momoGroup = document.getElementById("momo-fields-group");
+    const fileInput = document.getElementById("momo-screenshot");
+    const filePreview = document.getElementById("file-chosen-preview");
+
+    if (paymentSelect && cardGroup && momoGroup) {
+        paymentSelect.addEventListener("change", (e) => {
+            if (e.target.value === "momo") {
+                // Instantly swap visibility tags
+                cardGroup.style.display = "none";
+                momoGroup.style.display = "block";
+                
+                // Clear out requirements from card inputs so the form submits smoothly
+                document.getElementById("card-name")?.removeAttribute("required");
+                document.getElementById("card-num")?.removeAttribute("required");
+            } else {
+                cardGroup.style.display = "block";
+                momoGroup.style.display = "none";
+                
+                // Re-add requirements if they switch back to card payment channel
+                document.getElementById("card-name")?.setAttribute("required", "");
+                document.getElementById("card-num")?.setAttribute("required", "");
+            }
+        });
+    }
+
+    // Dynamic file upload text helper listener
+    if (fileInput && filePreview) {
+        fileInput.addEventListener("change", (e) => {
+            if (e.target.files.length > 0) {
+                filePreview.textContent = `Selected File: ${e.target.files[0].name} (Ready)`;
+                filePreview.style.color = "#D37286";
+            } else {
+                filePreview.textContent = "No file selected";
+                filePreview.style.color = "#8C8275";
+            }
+        });
+    }
+});

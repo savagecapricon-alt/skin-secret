@@ -8,11 +8,24 @@
     height: 70px;
     box-sizing: border-box;
 }
-#header img[alt="logo"]{
+#header img[alt="logo"],
+{
     height: 70px;
     width: 70px;
-    border-radius: 50%;
+    border-radius: 25%;
     object-fit: cover;
+}
+#header img[alt="logo"], 
+.nav-logo,
+img[alt="logo"] {
+    height: 65px !important;
+    width: auto !important;
+    border-radius: 25%;
+    object-fit: contain !important;
+    display: block !important;
+    
+    /* MAGIC FIX: Casts a soft white ambient lighting glow perfectly molded around the dark text inside your logo */
+    filter: drop-shadow(0px 2px 8px rgba(255, 255, 255, 0.85)) drop-shadow(0px 0px 2px #ffffff) !important;
 }
 #navbar {
     display: flex;
@@ -211,6 +224,89 @@ legend {
     grid-template-columns: 1fr 1fr;
     gap: 20px;
 }
+/* --- MTN MOBILE MONEY PAYMENT MODULE INTERFACE --- */
+
+.momo-instructions-card {
+    background-color: #FAF6EE !important; /* Soft cream brand fill color */
+    border: 1px solid #D37286 !important;   /* Signature Skin Secret rose pink outline line */
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin: 15px 0 25px 0 !important;
+    box-sizing: border-box !important;
+}
+
+.momo-header-flex {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    color: #D37286 !important;
+    font-size: 1.05rem !important;
+    margin-bottom: 15px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.momo-indicator-dot {
+    width: 10px !important;
+    height: 10px !important;
+    background-color: #FFCC00 !important; /* MTN signature golden yellow flash accent */
+    border-radius: 50% !important;
+    display: inline-block !important;
+}
+
+.momo-data-row {
+    font-size: 1rem !important;
+    color: #2C2523 !important;
+    margin: 0 0 10px 0 !important;
+}
+
+.momo-highlight {
+    font-family: 'Courier New', Courier, monospace !important;
+    font-weight: bold !important;
+    background: #ffffff !important;
+    padding: 3px 8px !important;
+    border-radius: 4px !important;
+    border: 1px solid #EAE1D4 !important;
+    font-size: 1.05rem !important;
+}
+
+.momo-note {
+    font-size: 0.85rem !important;
+    color: #61594E !important;
+    line-height: 1.5 !important;
+    margin: 15px 0 0 0 !important;
+    font-style: italic !important;
+}
+
+/* Customizing the File Upload Interface Layout Box */
+.momo-upload-label {
+    display: block !important;
+    background-color: #ffffff !important;
+    border: 1px dashed #D37286 !important; /* Dashed line indicators mean drag/drop file drop zones */
+    padding: 15px !important;
+    border-radius: 8px !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    color: #D37286 !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+}
+
+.momo-upload-label:hover {
+    background-color: #FFF5F5 !important;
+}
+
+.momo-file-input {
+    display: none !important; /* Hides the ugly native silver browser upload button choice button */
+}
+
+#file-chosen-preview {
+    font-size: 0.85rem !important;
+    color: #8C8275 !important;
+    margin-top: 6px !important;
+    font-style: italic !important;
+}
+
 
 /* Authorize & Place Order Call To Action Button */
 .place-order-btn {
@@ -426,7 +522,7 @@ legend {
 .footer-brand {
     color: #ffffff;                  /* High contrast white text */
     font-family: Arial, sans-serif;
-    font-size: 0.9rem;
+    font-size: 1.1rem;
     margin: 0;
     font-weight: 500;
 }
@@ -440,7 +536,7 @@ legend {
     color: #FAF6EE;                  /* Soft cream color text for primary footer nav options */
     text-decoration: none;           /* Removes default lines underneath */
     font-family: Arial, sans-serif;
-    font-size: 0.85rem;
+    font-size: 1.05rem;
     font-weight: 500;
     transition: opacity 0.2s ease;
 }
@@ -513,4 +609,69 @@ legend {
     margin-bottom: 18px !important;
     height: auto !important;
     clear: both !important;
+}
+/* --- FLOATING PRODUCT PAGE CHECKOUT GATEWAY BAR --- */
+#product-page-checkout-bar {
+    position: fixed !important;
+    bottom: 25px !important;            /* Floats gently above the screen footer boundary */
+    left: 50% !important;
+    transform: translateX(-50%) !important; /* Perfectly centers the capsule horizontally */
+    width: 90% !important;
+    max-width: 650px !important;        /* Clean structural pill dimension width */
+    background: rgba(255, 255, 255, 0.85) !important; /* Premium frosted glass backing */
+    backdrop-filter: blur(10px) !important;
+    border: 1px solid #D37286 !important; /* Skin Secret signature rose pink border */
+    border-radius: 40px !important;       /* Smooth capsule curves */
+    padding: 12px 25px !important;
+    box-shadow: 0 10px 30px rgba(211, 114, 134, 0.15) !important;
+    z-index: 9999 !important;             /* Ensures it floats safely on top of item grids */
+    box-sizing: border-box !important;
+    transition: all 0.3s ease-in-out !important;
+}
+
+/* Hidden state when the cart contains absolutely 0 items */
+#product-page-checkout-bar.hidden-checkout-bar {
+    opacity: 0 !important;
+    transform: translate(-50%, 40px) !important; /* Slides smoothly off-screen when empty */
+    pointer-events: none !important;
+}
+
+.checkout-bar-container {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.checkout-bar-left {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    color: #2C2523 !important;           /* Dark brand charcoal tone text */
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+}
+
+.bag-icon {
+    font-size: 1.2rem !important;
+    color: #D37286 !important;
+}
+
+/* Pink Checkout Core Action Button */
+.product-checkout-now-btn {
+    background-color: #D37286 !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 10px 24px !important;
+    border-radius: 30px !important;
+    font-size: 0.9rem !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 10px rgba(211, 114, 134, 0.2) !important;
+}
+
+.product-checkout-now-btn:hover {
+    background-color: #BE5F72 !important; /* Deeper rose tint upon user focus interaction */
+    transform: scale(1.02) !important;
 }

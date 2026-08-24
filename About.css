@@ -180,3 +180,74 @@
     .right-item { left: 0; }
     .timeline-dot { left: 24px !important; right: auto; }
 }
+/* --- TERMS & CONDITIONS POLICY DOWNLOAD CARD --- */
+.terms-download-section {
+    margin-top: 80px !important;
+    margin-bottom: 50px !important;
+}
+
+.terms-display-box {
+    background-color: #ffffff !important;
+    border: 1px solid #D37286 !important; /* Elegant rose pink framing border */
+    border-radius: 20px !important;        /* Spacious floating rounded edge caps */
+    padding: 40px !important;
+    box-shadow: 0 10px 30px rgba(211, 114, 134, 0.03) !important;
+    max-width: 850px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+}
+
+.terms-policy-group {
+    margin-bottom: 30px !important;
+}
+
+.terms-policy-group h4 {
+    color: #D37286 !important;            /* Signature Skin Secret brand heading accent */
+    font-size: 1.15rem !important;
+    margin: 0 0 10px 0 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+}
+
+.terms-policy-group p {
+    color: #61594E !important;            /* Premium muted earthy charcoal readable text font */
+    font-size: 0.95rem !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+}
+
+/* Download Action Button Capsule Alignment */
+.terms-action-wrapper {
+    text-align: center !important;
+    margin-top: 35px !important;
+    padding-top: 25px !important;
+    border-top: 1px dashed #F3EDE2 !important; /* Elegant separating baseline break grid */
+}
+
+.download-policy-btn {
+    display: inline-block !important;
+    background-color: #D37286 !important;  /* Perfect match to your navbar shade of pink */
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 14px 35px !important;         /* Physically large luxury-grade clickable button container */
+    border-radius: 30px !important;        /* Smooth rounded pill button caps */
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    box-shadow: 0 4px 15px rgba(211, 114, 134, 0.2) !important;
+    transition: all 0.2s ease-in-out !important;
+    cursor: pointer !important;
+}
+
+.download-policy-btn:hover {
+    background-color: #BE5F72 !important;  /* Soft color flip transition on cursor focus */
+    transform: translateY(-2px) !important; /* Interactive elegant physical hover lift action */
+    box-shadow: 0 6px 20px rgba(211, 114, 134, 0.3) !important;
+}
+
+.download-policy-btn span {
+    margin-right: 6px !important;
+    font-size: 1.1rem !important;
+}
+

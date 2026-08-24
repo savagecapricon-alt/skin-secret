@@ -1,7 +1,14 @@
+/* --- THE MASTER CORNER FLUSH RESET --- */
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    overflow-x: hidden; /* Prevents any hidden horizontal layout shifting */
+}
+
 img {
-    height: 70px;
-    width: 70px;
-    border-radius: 50%;
+    height: 500px;
+    width: 50px;
     object-fit: cover;
 }
 body {
@@ -19,6 +26,18 @@ body {
     background: #d37286;
     
 
+}
+#header img[alt="logo"], 
+.nav-logo,
+img[alt="logo"] {
+    height: 80px !important;
+    width: auto !important;
+    object-fit: contain !important;
+    border-radius: 25%;
+    display: block !important;
+    
+    /* MAGIC FIX: Casts a soft white ambient lighting glow perfectly molded around the dark text inside your logo */
+    filter: drop-shadow(0px 2px 8px rgba(255, 255, 255, 0.85)) drop-shadow(0px 0px 2px #ffffff) !important;
 }
 #navbar {
     display: flex;
@@ -53,14 +72,14 @@ body {
 
 }
 .hero-text img{
-    margin-left: 25px;
+    margin-left: 25px; v
     display: flex;
     flex-direction: column;
     align-items: center;}
 
      .hero{
         display: flex;
-        margin: 10px 10px 10px 10px;
+        margin: 0px 0px 40px 0px;
         align-items: center;
         flex-direction: row;
         background-image: url('productsonlybanner.jpeg');
@@ -72,12 +91,18 @@ width: 100%;
     min-height: 250px;
 max-height: 550px;
  }
-    .hero-text {
-        margin: 25px;
-        max-width: 500px;
-       
-       
-    }
+ .hero-text {
+    margin-left: 40px !important;         /* Pushes the text box away from the far left screen wall */
+    max-width: 500px !important;          /* Keeps text blocks from stretching into thin giant lines */
+    
+    /* THE VISIBILITY SOLUTION EFFECTS */
+    background: rgba(255, 255, 255, 0.75) !important; /* Semi-transparent bright white backing card */
+    backdrop-filter: blur(8px) !important;              /* High-end frosted glass blur effect */
+    border: 1px solid rgba(211, 114, 134, 0.2) !important; /* Soft rose pink boundary line */
+    border-radius: 16px !important;                     /* Rounded corners matching your storefront style */
+    padding: 30px !important;                           /* Generous internal breathing space for text */
+    box-shadow: 0 8px 32px rgba(211, 114, 134, 0.05) !important;
+}
 
     .hero-texth1{
         font-size: 50px;
@@ -234,7 +259,7 @@ input[type="email"] + input[type="submit"] {
 .footer-brand {
     color: #ffffff;                  /* High contrast white text */
     font-family: Arial, sans-serif;
-    font-size: 0.9rem;
+    font-size: 1.1rem;
     margin: 0;
     font-weight: 500;
 }
@@ -248,9 +273,13 @@ input[type="email"] + input[type="submit"] {
     color: #FAF6EE;                  /* Soft cream color text for primary footer nav options */
     text-decoration: none;           /* Removes default lines underneath */
     font-family: Arial, sans-serif;
-    font-size: 0.85rem;
+    font-size: 1.05rem;
     font-weight: 500;
     transition: opacity 0.2s ease;
+}
+.logo-container img
+#header a img{
+    filter: drop-shadow(0px 2px 8px rgba(255, 255, 255, 0.85)) drop-shaddow(0px 0px 2px #ffffff);
 }
 
 /* Adds a gentle visual change when users hover their cursor over footer options */
@@ -269,4 +298,87 @@ input[type="email"] + input[type="submit"] {
         justify-content: center;
         gap: 15px;
     }
+}
+/* --- ISOLATED FORM FIELD ALIGNMENT (Protects Subscription Bar) --- */
+
+/* Targets ONLY inputs directly inside your contact messaging layout box */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"],
+.contact-form select {
+    width: 100% !important;             /* Forces identical edge alignment */
+    box-sizing: border-box !important;  /* Keeps elements from breaking containment walls */
+    height: 48px !important;            /* Equal height control */
+    padding: 12px 18px !important;
+    border: 1px solid #D37286 !important;
+    border-radius: 8px !important;      /* Soft rounded text fields */
+    background-color: #ffffff !important;
+    font-size: 14px !important;
+}
+
+.contact-form textarea {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    height: 140px !important;           /* Clean vertical height for writing text */
+    padding: 15px !important;
+    border: 1px solid #D37286 !important;
+    border-radius: 8px !important;
+    resize: vertical !important;        /* Blocks horizontal distortion stretching */
+}
+/* --- HIGH-END CONTACT INFORMATION COLUMN STYLES --- */
+.contact-info-column {
+    background-color: #ffffff !important; /* Polished white info card layout background */
+    border: 1px solid #EAE1D4 !important; /* Soft framing border edge */
+    border-radius: 16px !important;       /* Floating rounded box aesthetic matching your brand */
+    padding: 35px 30px !important;        /* Spacious internal padding breathing space */
+    box-shadow: 0 4px 15px rgba(211, 114, 134, 0.02) !important;
+    font-family: 'Segoe UI', Arial, sans-serif !important;
+    max-width: 400px !important;
+}
+
+.contact-info-column h2 {
+    color: #D37286 !important;          /* Signature Skin Secret rose heading text */
+    font-size: 1.4rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    margin-top: 0 !important;
+    margin-bottom: 25px !important;
+    border-bottom: 1px dashed #F3EDE2 !important; /* Elegant divider separator line */
+    padding-bottom: 12px !important;
+}
+
+/* Individual data detail row layout blocks */
+.info-detail-block {
+    margin-bottom: 20px !important;      /* Creates equal vertical gaps between details */
+    line-height: 1.6 !important;
+}
+
+.info-detail-block strong {
+    display: block !important;           /* Moves data label titles directly above text strings */
+    color: #1A1A1A !important;
+    font-size: 0.9rem !important;
+    text-transform: uppercase !important; /* Crisp, clean modern typography */
+    letter-spacing: 0.5px !important;
+    margin-bottom: 4px !important;
+}
+
+.info-detail-block p {
+    margin: 0 !important;
+    color: #61594E !important;            /* Premium muted earthy charcoal description font color */
+    font-size: 1rem !important;
+}
+/* --- PREMIUM GOOGLE MAPS ADDRESS LINK --- */
+.maps-link {
+    color: #61594E !important;        /* Your custom muted earthy charcoal description color */
+    text-decoration: none !important; /* Removes default ugly browser underlines */
+    font-weight: 500 !important;
+    transition: all 0.2s ease !important;
+    display: inline-block !important;
+}
+
+/* Elegant visual feedback when a client hovers over the address text */
+.maps-link:hover {
+    color: #D37286 !important;        /* Swaps smoothly to your signature Skin Secret pink */
+    text-decoration: underline !important; /* Re-introduces a clean line on hover */
+    transform: translateY(-1px) !important; /* Micro physical lift effect */
 }
